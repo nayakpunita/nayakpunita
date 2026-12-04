@@ -1,5 +1,4 @@
 ## Hi there 👋
-I'm Punita Nayak
 
 🎓 First-year **B.Tech CSE (AI)** student, exploring the ever-evolving world of technology. <br>
 💻 Currently skilled in **Python & Web Development**, with a growing interest in **Data Analytics**. <br>
